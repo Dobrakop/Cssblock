@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Використання блоків у CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top">
+        <div class="header-content">
+            <p class="small-title">ПРАКТИЧНА РОБОТА · HTML + CSS</p>
+            <h1>Використання блоків у CSS</h1>
+            <p class="subtitle">Рамки, кольори та вкладення блоків один в одного</p>
+            <a href="#examples" class="header-button">Переглянути приклади ↓</a>
+        </div>
+    </header>
+
+    <main class="page" id="examples">
+
+        <div class="intro">
+            <span class="number">01</span>
+            <div>
+                <h2>Знайомство з блоками</h2>
+                <p>За допомогою блоків можна розділяти сторінку на частини, додавати фон, рамки та розміщувати елементи всередині один одного.</p>
+            </div>
+        </div>
+
+        <section class="work-section">
+            <div class="section-heading">
+                <span>ПРИКЛАД 1</span>
+                <h2>Звичайний блок</h2>
+            </div>
+
+            <div class="simple-demo">
+                <div class="simple-inner">
+                    <span class="mini-label">МІЙ БЛОК</span>
+                    <h3>Привіт, CSS!</h3>
+                    <p>Текст розташований по центру блоку.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="work-section">
+            <div class="section-heading">
+                <span>ПРИКЛАД 2</span>
+                <h2>Блок усередині блоку</h2>
+            </div>
+
+            <div class="outer">
+                <span class="block-label">ЗОВНІШНІЙ БЛОК</span>
+
+                <div class="inner">
+                    <span class="block-label">ВНУТРІШНІЙ БЛОК</span>
+                    <p>Один блок знаходиться всередині іншого.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="work-section">
+            <div class="section-heading">
+                <span>ПРИКЛАД 3</span>
+                <h2>Кілька рівнів вкладення</h2>
+            </div>
+
+            <div class="level-one">
+                <p class="level-name">Рівень 1</p>
+
+                <div class="level-two">
+                    <p class="level-name">Рівень 2</p>
+
+                    <div class="level-three">
+                        <p class="level-name">Рівень 3</p>
+                        <p class="level-text">Найменший блок</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="work-section">
+            <div class="section-heading">
+                <span>ПРИКЛАД 4</span>
+                <h2>Декілька блоків поруч</h2>
+            </div>
+
+            <div class="cards">
+                <div class="card card-blue">
+                    <span class="card-icon">01</span>
+                    <h3>HTML</h3>
+                    <p>Створює структуру сторінки.</p>
+                </div>
+
+                <div class="card card-purple">
+                    <span class="card-icon">02</span>
+                    <h3>CSS</h3>
+                    <p>Додає кольори та оформлення.</p>
+                </div>
+
+                <div class="card card-orange">
+                    <span class="card-icon">03</span>
+                    <h3>Блоки</h3>
+                    <p>Допомагають розміщувати елементи.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="work-section">
+            <div class="section-heading">
+                <span>ПРИКЛАД 5</span>
+                <h2>Інформаційний блок</h2>
+            </div>
+
+            <div class="info-box">
+                <div class="info-header">
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <p>Мій навчальний блок</p>
+                </div>
+
+                <div class="info-content">
+                    <h3>Вебдизайн — це цікаво!</h3>
+                    <p>HTML допомагає створити основу сайту, а CSS робить його красивим та зручним.</p>
+
+                    <div class="info-highlight">
+                        <p>Цей блок вкладений у головний інформаційний блок.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="conclusion">
+            <span class="conclusion-mark">✓</span>
+            <div>
+                <h2>Висновок</h2>
+                <p>Під час роботи я створив різні блоки за допомогою HTML та CSS. Навчився додавати рамки й фони, вирівнювати текст по центру та вкладати одні блоки в інші.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Виконав: <strong>Малостенко Костянтин</strong></p>
+        <p class="footer-note">Основи вебдизайну · 2026</p>
+    </footer>
+
+</body>
+</html>
+
